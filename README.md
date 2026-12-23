@@ -1,5 +1,14 @@
-<h1 align="center">Hi 👋, I'm Harsh</h1>
-<h3 align="center">Aspiring Embedded Systems & Edge AI Engineer from India 🇮🇳</h3>
+<p align="center"><img src="banner.svg" width="100%" alt="Harsh Thale, Embedded Systems and Edge AI" /></p>
+
+<p align="center"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=800&color=00E5FF&center=true&vCenter=true&width=600&lines=Hi+%F0%9F%91%8B%2C+I'm+Harsh;Aspiring+firmware+engineer;Building+with+ESP32;Learning+Edge+AI+and+TinyML" alt="Typing intro" /></p>
+
+```text
+[BOOT] harsh.os
+[ OK ] degree ........ B.Tech E&TC + AIML minor (2023-2027)
+[ OK ] project ....... OnionGuard (ESP32)
+[ .. ] loading ....... C/C++, firmware, TinyML
+[ >> ] status ........ open to embedded / IoT internships
+```
 
 ---
 
@@ -44,6 +53,12 @@ ESP32 system that monitors temperature, humidity and gas levels, controls a fan 
 ![GitHub streak](https://streak-stats.demolab.com?user=thaleharsh&theme=tokyonight)
 
 ![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=thaleharsh&layout=compact&theme=tokyonight)
+
+---
+
+## 🐍 Contribution Snake
+
+<p align="center"><img src="https://raw.githubusercontent.com/thaleharsh/thaleharsh/output/snake.svg" alt="Snake eating my contributions" /></p>
 
 ---
 
